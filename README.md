@@ -1,3 +1,5 @@
+Last updated: 2026-12-02
+
 # مكتبة pyscipopt للغة APL
 
 حل البرمجة الصحيحة. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pyscipopt`.
